@@ -1,5 +1,5 @@
-const angkaAcak = Math.floor(Math.random() * 100) + 1;
-const angkaRahasia = angkaAcak;
+let angkaAcak = Math.floor(Math.random() * 100) + 1;
+let angkaRahasia = angkaAcak;
 
 let kesempatan = 5;
 let percobaan = 0;
@@ -66,6 +66,9 @@ function resetGame() {
     kesempatan = 5;
     percobaan = 0;
     menang = false;
+
+    angkaAcak = Math.floor(Math.random() * 100) + 1;
+    angkaRahasia = angkaAcak;
 
     riwayatTebakan.length = 0;
 
