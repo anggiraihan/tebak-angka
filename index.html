@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tebak Angka</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-card">
+            <h1>Tebak Angka</h1>
+
+            <p class="subtitle">Tebak angka rahasia dari 1 sampai 100!</p>
+
+            <div class="info">
+                <div>
+                    <span>Kesempatan</span>
+                    <strong id="kesempatan">5</strong>
+                </div>
+
+                <div>
+                    <span>Percobaan</span>
+                    <strong id="percobaan">0</strong>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input
+                    type="number"
+                    id="tebakan"
+                    placeholder="Masukkan angka"
+                    min="1"
+                    max="100"
+                />
+
+                <button onclick="cekTebakan()">Tebak</button>
+            </div>
+
+            <div id="pesan" class="message">
+                Masukkan tebakanmu!
+            </div>
+
+            <div class="history">
+                <h3>Riwayat Tebakan</h3>
+
+                <p id="riwayat">Belum ada tebakan</p>
+            </div>
+
+            <button id="reset" onclick="resetGame()">Main Lagi</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
